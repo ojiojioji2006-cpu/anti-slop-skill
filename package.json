@@ -1,0 +1,35 @@
+{
+  "name": "anti-slop-skill",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Vendored Oxlint rules and coding-agent skill that reject low-evidence TypeScript and JavaScript patterns.",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "files": [
+    "src",
+    "skills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ojiojioji2006-cpu/anti-slop-skill.git"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "lint": "oxlint src",
+    "test": "node scripts/run-tests.mjs",
+    "typecheck": "tsc --noEmit",
+    "sync:assets": "node scripts/sync-assets.mjs",
+    "check:assets": "node scripts/sync-assets.mjs --check"
+  },
+  "dependencies": {
+    "@oxlint/plugins": "1.78.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.2.0",
+    "oxlint": "1.78.0",
+    "tsx": "4.23.12",
+    "typescript": "7.0.2"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "license": "MIT"
+}
